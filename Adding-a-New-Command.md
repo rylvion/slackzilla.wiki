@@ -1,5 +1,7 @@
 # Adding a new command
 
+> EDIT: for 
+
 ok so u wanna add a command. cool.
 here’s how u do it before u forget and cry later.
 
@@ -15,7 +17,8 @@ so first you have to go on `src/data/commands.json` and add a new entry on the f
         "cmd": "/sz-idk",
         "description": "idk what this do",
         "category": "erm its rlly is smth isnt it",
-        "file": "idk.js"
+        "file": "idk.js",
+        "usage_hint": "<idk>"
     }
 ```
 boom. u added it.
