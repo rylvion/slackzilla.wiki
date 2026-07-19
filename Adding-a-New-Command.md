@@ -1,7 +1,5 @@
 # Adding a new command
 
-> EDIT: for 
-
 ok so u wanna add a command. cool.
 here’s how u do it before u forget and cry later.
 
